@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="QR de contacto (demo)">
+  <rect width="200" height="200" rx="12" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="48" height="48" rx="6" fill="#485050"/>
+  <rect x="32" y="32" width="24" height="24" rx="3" fill="#F1F5F9"/>
+  <rect x="132" y="20" width="48" height="48" rx="6" fill="#485050"/>
+  <rect x="144" y="32" width="24" height="24" rx="3" fill="#F1F5F9"/>
+  <rect x="20" y="132" width="48" height="48" rx="6" fill="#485050"/>
+  <rect x="32" y="144" width="24" height="24" rx="3" fill="#F1F5F9"/>
+  <rect x="84" y="30" width="10" height="10" fill="#44AAB9"/>
+  <rect x="100" y="46" width="10" height="10" fill="#44AAB9"/>
+  <rect x="84" y="62" width="10" height="10" fill="#44AAB9"/>
+  <rect x="100" y="30" width="10" height="10" fill="#485050"/>
+  <rect x="116" y="46" width="10" height="10" fill="#485050"/>
+  <rect x="30" y="84" width="10" height="10" fill="#485050"/>
+  <rect x="46" y="100" width="10" height="10" fill="#485050"/>
+  <rect x="62" y="84" width="10" height="10" fill="#485050"/>
+  <rect x="84" y="92" width="14" height="14" rx="3" fill="#44AAB9"/>
+  <rect x="106" y="92" width="10" height="10" fill="#485050"/>
+  <rect x="122" y="84" width="10" height="10" fill="#485050"/>
+  <rect x="138" y="100" width="10" height="10" fill="#44AAB9"/>
+  <rect x="154" y="84" width="10" height="10" fill="#485050"/>
+  <rect x="84" y="120" width="10" height="10" fill="#485050"/>
+  <rect x="100" y="136" width="10" height="10" fill="#44AAB9"/>
+  <rect x="116" y="120" width="10" height="10" fill="#485050"/>
+  <rect x="132" y="136" width="10" height="10" fill="#485050"/>
+  <text x="100" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#485050">QR Demo</text>
+</svg>
